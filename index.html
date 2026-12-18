@@ -2,19 +2,19 @@
 *{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Inter,Arial,sans-serif;background:linear-gradient(rgba(255,255,255,.75),rgba(255,255,255,.75)),url('background.png') center top/cover no-repeat #f3fbf7;color:#173b2c}
 
 .wrap{padding:28px}.head{text-align:center;margin-bottom:24px}.head h1{margin:0;font-size:28px}.head p{margin:7px 0;color:#6c8178}.chart{width:1200px;margin:0 auto;position:relative;transform-origin:top left}#fit{width:100%;overflow:hidden}
-.top{position:relative;display:grid;grid-template-columns:1fr 170px 1fr;align-items:start;margin-bottom:24px}
-.headcard{position:relative;align-self:stretch;grid-column:2}.headcard:after{content:"";position:absolute;left:50%;top:0;bottom:-24px;border-left:2px solid #82aa98;z-index:0}
-.card{background:#fff;border:1px solid #d7e8df;border-radius:18px;box-shadow:0 8px 24px #174b2b14;padding:12px;text-align:center;width:170px;position:relative;z-index:2}
 .photo{display:block;width:100%;aspect-ratio:3/4;border-radius:12px;object-fit:cover;object-position:center 20%;background:#e6f3ec;border:2px solid #cde6d8}
-.role{font-size:12px;color:#668077;margin-top:8px}.name{font-weight:800;margin-top:3px;word-break:break-word}
-.korlas{grid-column:3;justify-self:start;margin-left:120px}
-.dash{position:absolute;left:calc(50% + 85px);top:110px;width:120px;border-top:2px dashed #7aa890}
-.waka-row{display:grid;grid-template-columns:repeat(4,1fr);column-gap:18px;row-gap:42px;position:relative;padding-top:34px}.waka-row:before{content:"";position:absolute;left:calc((100% - 54px)/8);right:calc((100% - 54px)/8);top:0;border-top:2px solid #82aa98}
-.dept{position:relative;text-align:center}.dept:before{content:"";position:absolute;top:-34px;left:50%;height:34px;border-left:2px solid #82aa98}
-.dept>.card{margin:0 auto}
-.staff{display:flex;flex-direction:column;gap:10px;align-items:center;align-self:start;position:relative}.staff:before{content:"";position:absolute;top:-42px;bottom:0;border-left:2px solid #82aa98;z-index:0}
-.staff .card,.wali .card{width:150px}.staff .photo,.wali .photo{aspect-ratio:4/5}
-.wali.bk .card:first-child{grid-column:2}.wali-title{text-align:center;margin:42px 0 16px}.wali{display:grid;grid-template-columns:repeat(7,1fr);gap:12px;justify-items:center}
+.card{background:#fff;border:1px solid #d7e8df;border-radius:18px;box-shadow:0 8px 24px #174b2b14;padding:12px;text-align:center;width:170px;position:relative;z-index:2}
+.role{font-size:13px;color:#4f6b60;margin-top:8px}.name{font-weight:800;margin-top:3px;word-break:break-word}
+.garis{position:absolute;left:0;top:0;z-index:1;overflow:visible;pointer-events:none}.garis .k{stroke:#d6202a;stroke-width:3;fill:none}.garis .o{stroke:#1d2b25;stroke-width:2;stroke-dasharray:8 6;fill:none}
+.lv{display:flex;justify-content:center;align-items:flex-start;gap:70px}.lv+.lv{margin-top:74px}#lvTu{margin-top:124px;gap:120px}
+#komite{position:absolute;left:930px;z-index:2}
+.unit{width:230px;padding:16px 12px}.unit .role{font-size:17px;font-weight:800;color:#173b2c;margin:0}.unit .photo{width:120px;margin:0 auto 10px}.unit .name{font-weight:600;font-size:14px}
+#lvUnit,#lvGuru{gap:150px}#lvSiswa.lv{margin-top:34px}
+.legenda{display:flex;justify-content:center;gap:28px;font-size:13px;color:#4f6b60;margin:30px 0 0}.legenda i{display:inline-block;width:38px;vertical-align:middle;margin-right:8px;border-top:3px solid #d6202a}.legenda .o i{border-top:2px dashed #1d2b25}
+.judul{text-align:center;margin:56px 0 16px}#lvWaka{gap:44px}.kolw{width:250px;display:flex;flex-direction:column;align-items:center}.staf{width:100%;margin-top:26px;display:flex;flex-direction:column;gap:12px}.staf .card{width:100%;display:flex;align-items:center;gap:12px;text-align:left;padding:8px 10px;border-radius:14px}.staf .photo{width:60px;flex:none;border-radius:9px}.staf .role{margin:0;font-size:12px}.staf .name{font-size:14px}
+.baris{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}.korlas{display:flex;justify-content:center;margin-bottom:18px}
+.baris .card{width:150px}.baris .photo{aspect-ratio:4/5}
+.kaki{text-align:center;margin:34px 0 6px}.kaki a{color:#4f6b60;font-size:13px}
 .loading{text-align:center;padding:60px;color:#6c8178}.err{max-width:700px;margin:40px auto;padding:20px;border-radius:14px;background:#fff1f1;color:#8b3131}
 @media(max-width:800px){.wrap{padding:14px}.head h1{font-size:22px}}
 
@@ -23,7 +23,7 @@
 .awrap{max-width:1100px;margin:auto;padding:24px}.bar{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:20px}.panel{background:#fff;border:1px solid #dcebe3;border-radius:18px;padding:20px;box-shadow:0 8px 25px #174b2b12;margin-bottom:18px}h1{margin:0}.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.item{border:1px solid #e0ebe6;border-radius:14px;padding:14px}.item strong{display:block;margin-bottom:8px}.row{display:flex;gap:8px}.row input[type=text]{flex:1;padding:10px;border:1px solid #ccdcd4;border-radius:9px}.btn{border:0;border-radius:9px;padding:10px 14px;background:#287a55;color:#fff;cursor:pointer;font-weight:700}.btn.secondary{background:#e7f1ec;color:#24563f}.btn.danger{background:#a63d3d}.status{padding:12px;border-radius:10px;background:#edf7f1;margin-bottom:15px}.login{max-width:420px;margin:80px auto}.hidden{display:none}.small{font-size:12px;color:#71857c}.actions{display:flex;gap:8px;flex-wrap:wrap}.file{display:none}@media(max-width:700px){.grid{grid-template-columns:1fr}.awrap{padding:14px}}
 
 </style></head><body>
-<div id="publicView"><div class="wrap"><div class="head"><h1>STRUKTUR ORGANISASI SMAN 15 BANDUNG</h1><p>Informasi diperbarui secara online</p></div><div id="app" class="loading">Memuat struktur organisasi…</div></div></div>
+<div id="publicView"><div class="wrap"><div class="head"><h1>STRUKTUR ORGANISASI SMAN 15 BANDUNG</h1><p>Informasi diperbarui secara online</p></div><div id="app" class="loading">Memuat struktur organisasi…</div><div class="kaki"><a href="#admin">🔐 Admin: isi dan ubah data</a></div></div></div>
 <div id="adminView" class="hidden"><div class="awrap"><div id="login" class="panel login"><h1>🔐 Admin</h1><p>Kelola Struktur Organisasi SMAN 15 Bandung</p><input id="pass" type="password" onkeydown="if(event.key==='Enter')login()" placeholder="Password" style="width:100%;padding:11px;margin:6px 0;border:1px solid #ccdcd4;border-radius:9px"><button class="btn" onclick="login()">Masuk</button><div id="loginmsg" class="small"></div></div><div id="panel" class="hidden"><div class="bar"><div><h1>Editor Struktur</h1><div class="small">Perubahan tersimpan langsung ke Google Spreadsheet</div></div><button class="btn secondary" onclick="logout()">Keluar</button></div><div id="statusEl" class="status">Memuat…</div><div class="actions"><button class="btn" onclick="saveAll()">💾 Simpan Semua</button><button class="btn secondary" onclick="location.href=location.pathname">👁️ Lihat Struktur</button></div><div id="list" class="panel" style="margin-top:15px"></div></div></div></div>
 <script>
 // ====== ISI SATU NILAI INI SAJA: URL aplikasi web dari Apps Script (berakhiran /exec) ======
@@ -41,13 +41,42 @@ let tokenKini='';
 const sesi={ambil(){try{return sessionStorage.getItem('so_token')||tokenKini}catch(e){return tokenKini}},simpan(t){tokenKini=t;try{sessionStorage.setItem('so_token',t)}catch(e){}},hapus(){tokenKini='';try{sessionStorage.removeItem('so_token')}catch(e){}}};
 function esc(s){return String(s||'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]))}
 
-function card(x,small=false){const ph=x.photo_url||'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22160%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23e6f3ec%22/%3E%3Ctext x=%2250%25%22 y=%2258%25%22 text-anchor=%22middle%22 font-size=%2260%22%3E%F0%9F%91%A4%3C/text%3E%3C/svg%3E';return `<div class="card"><img class="photo" referrerpolicy="no-referrer" src="${x.photo_url?esc(ph):ph}" alt=""><div class="role">${esc(x.role)}</div><div class="name">${esc(x.name||'Belum diisi')}</div></div>`}
+function card(x,unit=false){const ph=x.photo_url||'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22120%22 height=%22160%22%3E%3Crect width=%22100%25%22 height=%22100%25%22 fill=%22%23e6f3ec%22/%3E%3Ctext x=%2250%25%22 y=%2258%25%22 text-anchor=%22middle%22 font-size=%2260%22%3E%F0%9F%91%A4%3C/text%3E%3C/svg%3E';if(unit)return `<div class="card unit" data-k="${esc(x.key)}">${x.photo_url?`<img class="photo" referrerpolicy="no-referrer" src="${esc(ph)}" alt="">`:''}<div class="role">${esc(x.role)}</div>${x.name?`<div class="name">${esc(x.name)}</div>`:''}</div>`;return `<div class="card"><img class="photo" referrerpolicy="no-referrer" src="${x.photo_url?esc(ph):ph}" alt=""><div><div class="role">${esc(x.role)}</div><div class="name">${esc(x.name||'Belum diisi')}</div></div></div>`}
 // Salinan terakhir ditampilkan dulu supaya halaman cepat terbuka, lalu diganti data terbaru.
 async function loadPublic(){let lama=null;try{lama=localStorage.getItem('so_data');if(lama)tampil(JSON.parse(lama))}catch(e){lama=null}
   try{const {data}=await minta(),baru=JSON.stringify(data);if(baru!==lama)tampil(data);try{localStorage.setItem('so_data',baru)}catch(e){}}
   catch(e){if(!lama){const a=document.getElementById('app');a.className='';a.innerHTML='<div class="err">'+esc(e.message)+'</div>'}}}
-function tampil(data){const by=k=>data.filter(x=>x.group_key===k);const kepala=data.find(x=>x.key==='kepala'),korlas=data.find(x=>x.key==='korlas');let html=`<div id="fit"><div class="chart"><div class="top"><div class="headcard">${card(kepala||{role:'Kepala Sekolah',name:''})}</div><div class="dash"></div><div class="korlas">${card(korlas||{role:'Ketua Korlas',name:''})}</div></div><div class="waka-row">`;['kurikulum','kesiswaan','sarpras','humas'].forEach((g,i)=>{const d=data.find(x=>x.key===g);html+=`<div class="dept" style="grid-column:${i+1};grid-row:1">${card(d||{role:g,name:''})}</div><div class="staff" style="grid-column:${i+1};grid-row:2">${by(g).filter(x=>x.parent_key===g).map(x=>card(x,true)).join('')}</div>`});const bks=by('bk').sort((a,b)=>(a.key==='bk'?-1:0)-(b.key==='bk'?-1:0));html+=`</div><h2 class="wali-title">Guru BK</h2><div class="wali bk">${bks.map(x=>card(x,true)).join('')}</div><h2 class="wali-title">Wali Kelas</h2><div class="wali">${by('wali').map(x=>card(x,true)).join('')}</div></div></div>`;document.getElementById('app').className='';document.getElementById('app').innerHTML=html;fitChart();setTimeout(fitChart,300)}
-function fitChart(){const box=document.getElementById('fit');if(!box)return;const ch=box.firstElementChild;ch.style.transform='none';const s=Math.min(1,box.clientWidth/1200);ch.style.transform=`scale(${s})`;box.style.height=Math.ceil(ch.offsetHeight*s)+'px'}
+function tampil(data){
+  const by=g=>data.filter(x=>x.group_key===g),satu=k=>data.find(x=>x.key===k),staf=g=>by(g).filter(x=>x.key!==g);
+  const waka=['kurikulum','kesiswaan','sarpras','humas'];
+  const kolom=g=>{const a=satu(g),t=staf(g);return a||t.length?`<div class="kolw">${card(a||{role:'Wakasek '+g})}${t.length?`<div class="staf">${t.map(x=>card(x)).join('')}</div>`:''}</div>`:''};
+  const lv=(id,arr,unit)=>arr.length?`<div class="lv" id="${id}">${arr.map(x=>card(x,unit)).join('')}</div>`:'';
+  const koor=by('koordinator'),bk=satu('bk');if(bk)koor.splice(Math.min(1,koor.length),0,bk);
+  const unit=(...k)=>k.map(satu).filter(Boolean),komite=satu('komite'),korlas=satu('korlas'),wali=by('wali'),gbk=staf('bk');
+  let h=`<div id="fit"><div class="chart"><svg class="garis"></svg><div class="lv" id="lvKepala">${card(satu('kepala')||{role:'Kepala Sekolah'})}</div>`;
+  if(komite)h+=`<div id="komite">${card(komite)}</div>`;
+  h+=lv('lvTu',by('tu'))+`<div class="lv" id="lvWaka">${waka.map(kolom).join('')}</div>`+lv('lvKoor',koor)+lv('lvUnit',unit('mgmp','mgbk'),true)+lv('lvGuru',unit('gurumapel','gurubk'),true)+lv('lvSiswa',unit('siswa'),true);
+  h+='<div class="legenda"><span><i></i>Garis komando</span><span class="o"><i></i>Garis koordinasi</span></div>';
+  if(gbk.length)h+=`<h2 class="judul">Guru BK</h2><div class="baris">${gbk.map(x=>card(x)).join('')}</div>`;
+  if(korlas||wali.length)h+=`<h2 class="judul">Wali Kelas</h2>${korlas?`<div class="korlas">${card(korlas)}</div>`:''}<div class="baris">${wali.map(x=>card(x)).join('')}</div>`;
+  const a=document.getElementById('app');a.className='';a.innerHTML=h+'</div></div>';fitChart();setTimeout(fitChart,300)}
+// Garis dihitung dari posisi kotak, jadi menyesuaikan sendiri bila jabatan ditambah atau dikurangi.
+function gambarGaris(ch){
+  const q=s=>[...ch.querySelectorAll(s)],kotak=e=>{let x=0,y=0,n=e;while(n&&n!==ch){x+=n.offsetLeft;y+=n.offsetTop;n=n.offsetParent}return{l:x,r:x+e.offsetWidth,t:y,b:y+e.offsetHeight,c:x+e.offsetWidth/2,m:y+e.offsetHeight/2}};
+  const M=594,H=606,k=[],o=[],kep=kotak(q('#lvKepala .card')[0]),ko=q('#komite')[0];
+  if(ko){ko.style.top=kep.b+44-ko.offsetHeight/2+'px';const z=kotak(ko);o.push(`M${H} ${z.m}H${z.l}`)}
+  let akhirK=kep.b,akhirO=ko?kotak(ko).m:kep.b;
+  for(const id of ['lvTu','lvWaka','lvKoor','lvUnit']){const b=q(`#${id}>.card,#${id}>.kolw>.card`).map(kotak);if(!b.length)continue;const t=b[0].t,yk=t-42,yo=t-28,xs=b.map(z=>z.c);
+    k.push(`M${Math.min(M,...xs.map(x=>x-6))} ${yk}H${Math.max(M,...xs.map(x=>x-6))}`);o.push(`M${Math.min(H,...xs.map(x=>x+6))} ${yo}H${Math.max(H,...xs.map(x=>x+6))}`);
+    xs.forEach(x=>{k.push(`M${x-6} ${yk}V${t}`);o.push(`M${x+6} ${yo}V${t}`)});akhirK=yk;akhirO=yo}
+  q('.kolw').forEach(e=>{const t=[...e.querySelectorAll('.staf .card')];if(t.length){const a=kotak(e.firstElementChild);k.push(`M${a.c} ${a.b}V${kotak(t[t.length-1]).t}`)}});
+  k.push(`M${M} ${kep.b}V${akhirK}`);o.push(`M${H} ${kep.b}V${akhirO}`);
+  const u=n=>{const e=q(`.unit[data-k="${n}"]`)[0];return e&&kotak(e)},gm=u('gurumapel'),gb=u('gurubk'),s=u('siswa');
+  [[u('mgmp'),gm],[u('mgbk'),gb]].forEach(([a,b])=>{if(a&&b){k.push(`M${a.c-6} ${a.b}V${b.t}`);o.push(`M${a.c+6} ${a.b}V${b.t}`)}});
+  if(gm&&gb)o.push(`M${gm.r} ${(Math.max(gm.t,gb.t)+Math.min(gm.b,gb.b))/2}H${gb.l}`);
+  if(s&&gm)k.push(`M${gm.c} ${gm.b}V${s.m}H${s.l}`);if(s&&gb)k.push(`M${gb.c} ${gb.b}V${s.m}H${s.r}`);
+  const g=q('.garis')[0];g.setAttribute('width',1200);g.setAttribute('height',ch.offsetHeight);g.innerHTML=`<path class="o" d="${o.join('')}"/><path class="k" d="${k.join('')}"/>`}
+function fitChart(){const box=document.getElementById('fit');if(!box)return;const ch=box.firstElementChild;ch.style.transform='none';gambarGaris(ch);const s=Math.min(1,box.clientWidth/1200);ch.style.transform=`scale(${s})`;box.style.height=Math.ceil(ch.offsetHeight*s)+'px'}
 window.addEventListener('resize',fitChart);window.addEventListener('load',fitChart);
 
 
